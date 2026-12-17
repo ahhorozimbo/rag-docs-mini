@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+indice.json
+pacote/
+*.zip
+.env
